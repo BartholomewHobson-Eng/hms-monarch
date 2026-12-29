@@ -11,6 +11,12 @@ HMS Monarch
 
 ![HMS Monarch](images/HMS-Monarch-Decal.png)
 
+<p align = "center">
+    <img src="images/HMS-Monarch-Decal.png" alt="HMS Monarch Decal" width="700">
+    <br>
+    <em>Figure 1: HMS Monarch Decal.
+</p>
+
 ## Summary
 
 This document presents the concept designs for HMS Monarch, a modern multi-role frigate for the Royal Navy. The vessel features standardized modular interfaces on its flight deck, allowing for the integration of mission-specific equipment in the form of containerised modules. These modules enhance the vessel’s versatility in various operational scenarios.
@@ -39,7 +45,7 @@ How can I introduce quick swapping and non-vital equipment onto a maritime platf
 | Internal volume used | 2.9% maximum | Introduction, p. 1 |
 | Requirements met | 54 of 80 (91% of Must) | Section 7.1 |
 
-## How the design was built
+## How the design was developed
 
 HMS Monarch is an updated version of the Leanda Class warship (38). She was designed in 2D using declassified documents and hand measurements. 87 individual bulkheads (horizontal slices of the hull) were produced using AutoCAD before being lofted together in Fusion to form a 3D model. The 3D model was then subjected to the distortion forces calculated in the Design Specification using FEA. These forces distorted the hull and showed that significant deformation of the top deck would occur, which would damage any integrated design interface. This modelling would be passed on to the Mark IV design process as the environmental context for the interface.
 
