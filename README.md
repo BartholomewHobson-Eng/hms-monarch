@@ -9,7 +9,7 @@ I've decided to publish my Thesis as my first activity on GitHub. HMS Monarch re
 
 HMS Monarch 
 
-![HMS Monarch](images/HMS Monarch Decal.JPG)
+![HMS Monarch](images/HMS-Monarch-Decal.JPG)
 
 ## Summary
 
