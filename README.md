@@ -10,13 +10,13 @@ I've decided to publish my Thesis as my first activity on GitHub. HMS Monarch re
 HMS Monarch 
 
 <p align = "center">
-    <img src="images/HMS-Monarch-Full-3D-Model.png" alt="HMS Monarch Full 3D model" width="500">
+    <img src="images/HMS-Monarch-Full-3D-Model.png" alt="HMS Monarch Full 3D model" width="700">
     <br>
     <em>Figure 1: HMS Monarch full 3D design in Fusion showing her updated top decks, enlarged hanger, new radar and forward weapon system.
 </p>
 
 <p align = "center">
-    <img src="images/Interface-On-Full-Model.png" alt="Interface On Full Model" width="300">
+    <img src="images/Interface-On-Full-Model.png" alt="Interface On Full Model" width="500">
     <br>
     <em>Figure 2: HMS Monarch Mark IV module interfaces on her flight deck within the full 3D design.
 </p>
@@ -57,7 +57,7 @@ HMS Monarch is an updated version of the Leanda Class warship (38). She was desi
 Finally, HMS Monarch was finished off with its modernisation program and the introduction of the top decks. She has updated power & propulsion systems, a new main gun, an enlarged hanger space and bridge.
 
 <p align = "center">
-    <img src="images/Design-Process.png" alt="Design Process" width="500">
+    <img src="images/Design-Process.png" alt="Design Process" width="700">
     <br>
     <em>Figure 1: The process of designing HMS Monarch as a timeline of events.
 </p>
@@ -73,7 +73,7 @@ The below test results indicate the successful design of the Mark IV. It can wit
 The Mark IV offers three size levels of modules, 2.5m, 5m and 7.5m. In line with the worst case scenario testing, priority was given to the largest available module size.
 
 <p align = "center">
-    <img src="images/Mark-IV-Interface.png" alt="Mark IV Interface" width="300">
+    <img src="images/Mark-IV-Interface.png" alt="Mark IV Interface" width="500">
     <br>
     <em>Figure 2: Mark IV deck mounter module interface showing the three tiered solution.
 </p>
@@ -85,7 +85,7 @@ Mark I explored the relationship between a deck undergoing normal distortion and
 A full breakdown of the design development including their TRIZ contradiction statements and resolutions can be found in Section 4 within the main report and Appendix C. 
 
 <p align = "center">
-    <img src="images/Double-Diamond.png" alt="Double Biamond" width="300">
+    <img src="images/Double-Diamond.png" alt="Double Biamond" width="500">
     <br>
     <em>Figure 3: Double Diamond development methodology used to develop the Mark IV Module Interface.
 </p>
