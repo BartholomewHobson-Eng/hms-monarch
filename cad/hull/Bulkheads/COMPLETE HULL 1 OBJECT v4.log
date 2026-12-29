@@ -1,0 +1,18 @@
+COMPLETE HULL 1 OBJECT v4: Simulation Model 1 - Study 1 - Static Stress
+_____ 2024-03-14 19:13:26 _____
+Document is being uploaded to cloud storage. Cloud job is pending.
+Starting solve
+Job has finished with errors.
+ Receiving results.
+194901 Tetrahedra :  100.0% of elements (100.0% of volume) 
+       Face Angle min:  0.698,  max : 178
+       Dihedral Angle min:  0.219,  max : 179
+       Worst shape ratio :  509  on element 16680
+       Worst aspect ratio :  34.7  on element 22458, shortest edge: 0.000182, longest : 0.132
+       Lowest collapse ratio :  0.00387  on element 14490
+       Worst Jacobian ratio :  8.44  on element 20139
+Error: Simulation Model 1:1|Body_6
+Error: Simulation Model 1:1|Body_7
+Base mesh: 409229 nodes, 194901 elements
+Error: Please inspect mesh failures.
+

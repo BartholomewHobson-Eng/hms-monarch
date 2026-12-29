@@ -114,7 +114,7 @@ Since beginning full time work as a Systems Design engineer, there are a number 
 
 | Folder | Contents |
 | --- | --- |
-| `docs/` | Final Design Report and Appendices A–E (PDF) |
+| `docs/` | Final Design Report, Viva Presentation and Appendices A–E (PDF) |
 | `cad/` | Mark IV assembly, hull and hatch models; 3D-print files for the scale model modules |
 | `data/` | Weight and cost calculation spreadsheet |
 | `images/` | Renders and figures |
