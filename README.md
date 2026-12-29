@@ -10,10 +10,17 @@ I've decided to publish my Thesis as my first activity on GitHub. HMS Monarch re
 HMS Monarch 
 
 <p align = "center">
-    <img src="images/HMS-Monarch-Decal.png" alt="HMS Monarch Decal" width="300">
+    <img src="images/HMS-Monarch-Full-3D-Model.png" alt="HMS Monarch Full 3D model" width="500">
     <br>
-    <em>Figure 1: HMS Monarch Decal.
+    <em>Figure 1: HMS Monarch full 3D design in Fusion showing her updated top decks, enlarged hanger, new radar and forward weapon system.
 </p>
+
+<p align = "center">
+    <img src="images/Interface-On-Full-Model.png" alt="Interface On Full Model" width="300">
+    <br>
+    <em>Figure 2: HMS Monarch Mark IV module interfaces on her flight deck within the full 3D design.
+</p>
+
 
 ## Summary
 
@@ -49,8 +56,11 @@ HMS Monarch is an updated version of the Leanda Class warship (38). She was desi
 
 Finally, HMS Monarch was finished off with its modernisation program and the introduction of the top decks. She has updated power & propulsion systems, a new main gun, an enlarged hanger space and bridge.
 
-<!-- report Figure 14 (design timeline), Figure 18 (2D bulkheads to 3D), Figure 19 (hull FEA). -->
-
+<p align = "center">
+    <img src="images/Design-Process.png" alt="Design Process" width="500">
+    <br>
+    <em>Figure 1: The process of designing HMS Monarch as a timeline of events.
+</p>
 
 
 ## The Mark IV module interface
@@ -65,11 +75,21 @@ The Mark IV offers three size levels of modules, 2.5m, 5m and 7.5m. In line with
 <p align = "center">
     <img src="images/Mark-IV-Interface.png" alt="Mark IV Interface" width="300">
     <br>
-    <em>Figure 1: Mark IV deck mounter module interface showing the three tiered solution.
+    <em>Figure 2: Mark IV deck mounter module interface showing the three tiered solution.
 </p>
 
+Defining the Mark IV module interface followed a double-diamong development plan complimented by the TRIZ methodology of technical innovation. A full breakdown of the Mark I - III development can be found within the report. 
 
-<!-- The Mark I to Mark III cycles are in docs/Appendix_C. Optionally add YOUR WORDS: a line per Mark on what failed and what you changed. -->
+Mark I explored the relationship between a deck undergoing normal distortion and the interface, demonstration how several features such as sharp corners and thin weld lines would likely fail under normal operating conditions. Mark II aimed at defining and focus testing improvements on the Mark I, including how to spread forces throughout the design by using supporting elements and introduced the 3 tiered hatch system. Mark III added the final details of the design before each individual elements was integrated together and tested as the Mark IV. 
+
+A full breakdown of the design development including their TRIZ contradiction statements and resolutions can be found in Section 4 within the main report and Appendix C. 
+
+<p align = "center">
+    <img src="images/Double-Diamond.png" alt="Double Biamond" width="300">
+    <br>
+    <em>Figure 3: Double Diamond development methodology used to develop the Mark IV Module Interface.
+</p>
+
 
 ## Conclusions
 
@@ -86,13 +106,15 @@ This project and its outcomes fulfill the requirements of the first phase of a s
 2. Finishing the Interface Design by Adding a Passive Drainage System
 3. Improving the Cost Estimation.
 
-<!-- Add what you'd do now, with what you've learned since 2024. Could rebuild the weight/cost model or the hogging/sagging calculation in Python and link it here. -->
+
+Since beginning full time work as a Systems Design engineer, there are a number of additional work packages I would have sought to undertake - particularly as I have a better understanding of the customer needs. Primarily this would be to improve understanding around the integration implications for the "system-of-systems" on-board the vessel. With space at a premium, even 3% of internal volume being occupied by these modules will have impact on other systems within the vessel. Better understanding around whether the Mark IV could be retrofitted onto an existing vessel or whether it would need to be included within the design from the outset would have improved the business case. This could have begun to explore specific modules, their power and computational requirements as well, providing further detailing on how modules could bring further uses to maritime platforms. 
+
 
 ## What's in this repository
 
 | Folder | Contents |
 | --- | --- |
-| `docs/` | Final Design Report and Appendices B–E (PDF) |
+| `docs/` | Final Design Report and Appendices A–E (PDF) |
 | `cad/` | Mark IV assembly, hull and hatch models; 3D-print files for the scale model modules |
 | `data/` | Weight and cost calculation spreadsheet |
 | `images/` | Renders and figures |
@@ -106,4 +128,13 @@ This self-initiated project was sparked by my immersion in the Royal Navy and De
 
 ## Licence
 
-<!-- YOUR CHOICE: see UPLOAD_CHECKLIST.md step 4. -->
+© 2024 Bartholomew Hobson. All rights reserved.
+
+This repository is shared for viewing only. No permission is granted to copy, modify or redistribute its contents without written consent.
+
+
+<p align = "center">
+    <img src="images/HMS-Monarch-Decal.png" alt="HMS Monarch Decal" width="300">
+    <br>
+    <em>HMS Monarch Decal.
+</p>
