@@ -1,0 +1,4 @@
+# Backup, temporary and log files from AutoCAD and Fusion
+*.bak
+*.tmp
+*.log

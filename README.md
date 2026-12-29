@@ -112,11 +112,11 @@ Since beginning full time work as a Systems Design engineer, there are a number 
 | Folder | Contents |
 | --- | --- |
 | `docs/` | Final Design Report, Viva Presentation and Appendices A–E (PDF) |
-| `cad/` | Full HMS Monarch STEP File, Mark IV assembly, hull and hatch models, 3D-print files for the scale model modules |
+| `cad/` | Full HMS Monarch model (zipped STL), Mark IV assembly, hull and hatch models, 3D-print files for the scale model modules |
 | `data/` | Weight and cost calculation spreadsheet |
 | `images/` | Renders and figures |
 
-The full-detail ship model (`HMS Monarch v4.obj`) is available as an STL file with a range of supporting files within the CAD folder. 
+The full-detail ship model (`cad/HMS Monarch v4 Full Model.zip`) is available as an STL file with a range of supporting files within the CAD folder. 
 
 ## Acknowledgements
 
@@ -133,5 +133,5 @@ This repository is shared for viewing only. No permission is granted to copy, mo
 <p align = "center">
     <img src="images/HMS-Monarch-Decal.png" alt="HMS Monarch Decal" width="300">
     <br>
-    <em>HMS Monarch Decal.
+    <em>HMS Monarch Decal.</em>
 </p>
