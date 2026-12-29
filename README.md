@@ -9,10 +9,8 @@ I've decided to publish my Thesis as my first activity on GitHub. HMS Monarch re
 
 HMS Monarch 
 
-![HMS Monarch](images/HMS-Monarch-Decal.png)
-
 <p align = "center">
-    <img src="images/HMS-Monarch-Decal.png" alt="HMS Monarch Decal" width="700">
+    <img src="images/HMS-Monarch-Decal.png" alt="HMS Monarch Decal" width="300">
     <br>
     <em>Figure 1: HMS Monarch Decal.
 </p>
@@ -64,7 +62,12 @@ The below test results indicate the successful design of the Mark IV. It can wit
 
 The Mark IV offers three size levels of modules, 2.5m, 5m and 7.5m. In line with the worst case scenario testing, priority was given to the largest available module size.
 
-<!-- Figure 69 (full Mark IV design), Figures 70–71 (hatch and bucket features), Figure 72 (testing). -->
+<p align = "center">
+    <img src="images/Mark-IV-Interface.png" alt="Mark IV Interface" width="300">
+    <br>
+    <em>Figure 1: Mark IV deck mounter module interface showing the three tiered solution.
+</p>
+
 
 <!-- The Mark I to Mark III cycles are in docs/Appendix_C. Optionally add YOUR WORDS: a line per Mark on what failed and what you changed. -->
 
