@@ -4,21 +4,18 @@
 
 MEng Integrated Design Engineering final year project, University of Bath, 2023–24. Author: Bartholomew A. Hobson.
 
-I've decided to publish my Thesis as my first activity on GitHub. HMS Monarch represents the backbone of the skills I learned while studying Integrated Design Engineering - skills which have been developed and progressed by a range of work and personal projects. By learning the basic of using Git through the uploading of my Thesis, I hope to build a repository of demonstrable skills that I may take forward in my professional and personal life as an engineer. 
-
-
-HMS Monarch 
+I've decided to publish my Thesis as my first activity on GitHub. HMS Monarch represents the backbone of the skills I learned while studying Integrated Design Engineering - skills which have been developed and progressed by a range of work and personal projects. By learning the basics of using Git through the uploading of my Thesis, I hope to build a repository of demonstrable skills that I may take forward in my professional and personal life as an engineer. 
 
 <p align = "center">
     <img src="images/HMS-Monarch-Full-3D-Model.png" alt="HMS Monarch Full 3D model" width="700">
     <br>
-    <em>Figure 1: HMS Monarch full 3D design in Fusion showing her updated top decks, enlarged hanger, new radar and forward weapon system.
+    <em>Figure 1: HMS Monarch full 3D design in Fusion showing her updated top decks, enlarged hanger, new radar and forward weapon system.</em>
 </p>
 
 <p align = "center">
     <img src="images/Interface-On-Full-Model.png" alt="Interface On Full Model" width="500">
     <br>
-    <em>Figure 2: HMS Monarch Mark IV module interfaces on her flight deck within the full 3D design.
+    <em>Figure 2: HMS Monarch Mark IV module interfaces on her flight deck within the full 3D design.</em>
 </p>
 
 
@@ -59,7 +56,7 @@ Finally, HMS Monarch was finished off with its modernisation program and the int
 <p align = "center">
     <img src="images/Design-Process.png" alt="Design Process" width="700">
     <br>
-    <em>Figure 1: The process of designing HMS Monarch as a timeline of events.
+    <em>Figure 3: The process of designing HMS Monarch as a timeline of events.</em>
 </p>
 
 
@@ -75,19 +72,19 @@ The Mark IV offers three size levels of modules, 2.5m, 5m and 7.5m. In line with
 <p align = "center">
     <img src="images/Mark-IV-Interface.png" alt="Mark IV Interface" width="500">
     <br>
-    <em>Figure 2: Mark IV deck mounter module interface showing the three tiered solution.
+    <em>Figure 4: Mark IV deck-mounted module interface showing the three tiered solution.</em>
 </p>
 
-Defining the Mark IV module interface followed a double-diamong development plan complimented by the TRIZ methodology of technical innovation. A full breakdown of the Mark I - III development can be found within the report. 
+Defining the Mark IV module interface followed a double diamond development plan complimented by the TRIZ methodology of technical innovation. A full breakdown of the Mark I - III development can be found within the report. 
 
-Mark I explored the relationship between a deck undergoing normal distortion and the interface, demonstration how several features such as sharp corners and thin weld lines would likely fail under normal operating conditions. Mark II aimed at defining and focus testing improvements on the Mark I, including how to spread forces throughout the design by using supporting elements and introduced the 3 tiered hatch system. Mark III added the final details of the design before each individual elements was integrated together and tested as the Mark IV. 
+Mark I explored the relationship between a deck undergoing normal distortion and the interface, demonstrating how several features such as sharp corners and thin weld lines would likely fail under normal operating conditions. Mark II aimed at defining and focus testing improvements on the Mark I, including how to spread forces throughout the design by using supporting elements and introduced the 3 tiered hatch system. Mark III added the final details of the design before each individual element was integrated together and tested as the Mark IV. 
 
 A full breakdown of the design development including their TRIZ contradiction statements and resolutions can be found in Section 4 within the main report and Appendix C. 
 
 <p align = "center">
-    <img src="images/Double-Diamond.png" alt="Double Biamond" width="500">
+    <img src="images/Double-Diamond.png" alt="Double Diamond" width="500">
     <br>
-    <em>Figure 3: Double Diamond development methodology used to develop the Mark IV Module Interface.
+    <em>Figure 5: Double Diamond development methodology used to develop the Mark IV Module Interface.</em>
 </p>
 
 
@@ -119,7 +116,7 @@ Since beginning full time work as a Systems Design engineer, there are a number 
 | `data/` | Weight and cost calculation spreadsheet |
 | `images/` | Renders and figures |
 
-The full-detail ship model (`HMS Monarch v4.obj`) is too large for the repository and is attached to the [Releases](../../releases) page.
+The full-detail ship model (`HMS Monarch v4.obj`) is available as an STL file with a range of supporting files within the CAD folder. 
 
 ## Acknowledgements
 
