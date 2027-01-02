@@ -107,12 +107,30 @@ This project and its outcomes fulfill the requirements of the first phase of a s
 Since beginning full time work as a Systems Design engineer, there are a number of additional work packages I would have sought to undertake - particularly as I have a better understanding of the customer needs. Primarily this would be to improve understanding around the integration implications for the "system-of-systems" on-board the vessel. With space at a premium, even 3% of internal volume being occupied by these modules will have impact on other systems within the vessel. Better understanding around whether the Mark IV could be retrofitted onto an existing vessel or whether it would need to be included within the design from the outset would have improved the business case. This could have begun to explore specific modules, their power and computational requirements as well, providing further detailing on how modules could bring further uses to maritime platforms. 
 
 
+## Hull girder loads (analysis code)
+
+[`analysis/hull_girder_loads.py`](analysis/hull_girder_loads.py) recalculates the hogging and sagging wave bending moments shown in the report (Figure 13) using the IACS UR S11 longitudinal strength formulae, and plots them along the length of the ship. A MATLAB version ([`hull_girder_loads.m`](analysis/hull_girder_loads.m)) gives the same result.
+
+| Result | Value |
+| --- | --- |
+| Peak hogging moment | 157,496 kNm |
+| Peak sagging moment | -197,561 kNm |
+| Equivalent midship point load (hogging, P = 4M/L) | 5,555 kN |
+| Equivalent midship point load (sagging, P = 4M/L) | 6,969 kN |
+
+<p align="center">
+  <img src="analysis/hull_girder_loads.png" alt="Hogging and sagging wave bending moments along HMS Monarch" width="700">
+</p>
+
+Run it with `python analysis/hull_girder_loads.py` (requires `numpy` and `matplotlib`).
+
 ## What's in this repository
 
 | Folder | Contents |
 | --- | --- |
 | `docs/` | Final Design Report, Viva Presentation and Appendices A–E (PDF) |
 | `cad/` | Full HMS Monarch STL (zipped), Mark IV assembly, hull and hatch models, 3D-print files for the scale model modules |
+| `analysis/` | Hull girder bending moment calculation (Python and MATLAB) and its output plot |
 | `data/` | Weight and cost calculation spreadsheet |
 | `images/` | Renders and figures |
 
