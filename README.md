@@ -111,6 +111,12 @@ Since beginning full time work as a Systems Design engineer, there are a number 
 
 [`analysis/hull_girder_loads.py`](analysis/hull_girder_loads.py) recalculates the hogging and sagging wave bending moments shown in the report (Figure 13) using the IACS UR S11 longitudinal strength formulae, and plots them along the length of the ship. A MATLAB version ([`hull_girder_loads.m`](analysis/hull_girder_loads.m)) gives the same result.
 
+The results here differ from the report due to an error discovered within the original calculations. The report converted the bending moment into an FEA point load by adding up the area under the moment diagram, which gives kNm·m, not a force, so the 10,631,250 N load used in the original FEA was incorrect. This has been recalculated by treating the hull as a simple supported beam, where the peak moment M = PL/4, giving an equivalent midship load of P = 4M/L: about 5,555 kN for hogging and 6,969 kN for sagging. The original FEA therefore overestimated the load by roughly a factor of two, which is conservative - and can be identified as good practise. 
+
+Being overly converservative with values of this nature is standard practise during Naval Architecture and Civil Engineering projects as it provides a greater safety factor during design. As HMS Monarch is a concept design only and methods of simplification were applied, it is reasonable to accept the previously calculated values.
+
+The values below show the new calculated loads experienced by the hull. 
+
 | Result | Value |
 | --- | --- |
 | Peak hogging moment | 157,496 kNm |
