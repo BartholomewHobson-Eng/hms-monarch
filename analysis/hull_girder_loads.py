@@ -3,7 +3,7 @@ Wave-induced hull girder bending moments for the Leander Class / HMS Monarch.
 
 Reconstruction of the MATLAB calculation behind Figure 13 of the HMS Monarch
 Final Design Report (2024), using the IACS Unified Requirement S11
-(Longitudinal Strength Standard) formulae:
+(Longitudinal Strength Standard) formulae (referenced in Introduction to Naval Architecture):
 
     Hogging:  Mw(+) = +190 * M * C * L^2 * B * Cb          * 1e-3   [kNm]
     Sagging:  Mw(-) = -110 * M * C * L^2 * B * (Cb + 0.7)  * 1e-3   [kNm]
